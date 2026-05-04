@@ -1,0 +1,13 @@
+<section class="videos-section">
+  <div class="section-header">
+    <h3>What Our Customers Say</h3>
+  </div>
+  <div class="scroll-row">
+    <a *ngFor="let id of videoIds"
+       [href]="'https://www.youtube.com/watch?v=' + id"
+       class="video-thumb" target="_blank" rel="noopener">
+      <img [src]="'https://img.youtube.com/vi/' + id + '/hqdefault.jpg'" alt="Customer Video" loading="lazy">
+      <div class="play-icon">▶</div>
+    </a>
+  </div>
+</section>

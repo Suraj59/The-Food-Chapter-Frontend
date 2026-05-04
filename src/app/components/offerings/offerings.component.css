@@ -1,0 +1,53 @@
+.offerings-section { padding: 32px 16px; }
+.section-header { text-align: center; margin-bottom: 24px; }
+.section-header h3 { font-size: 1rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #222; margin: 0; }
+.section-header h4 { font-size: 1rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin: 0; }
+.red { color: #C41E24; }
+.section-header h4::before,
+.section-header h4::after { content: ''; display: inline-block; width: 80px; height: 2px; background: #ddd; vertical-align: middle; margin: 0 12px; }
+.offerings-grid { display: flex; flex-direction: column; gap: 24px; }
+.offering-card {
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  border: 1px solid #eee;
+}
+.offering-card.reverse { flex-direction: row-reverse; }
+.offering-card img { width: 45%; object-fit: cover; min-height: 220px; display: block; }
+.offering-info { padding: 16px; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.offering-badge {
+  background: #222;
+  color: #fff;
+  padding: 3px 12px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  width: fit-content;
+}
+.logo-small { font-size: 0.8rem; font-weight: 700; }
+.logo-small span { color: #C41E24; }
+.offering-name { font-size: 1.4rem; font-weight: 900; color: #222; margin: 0; }
+.offering-name.buffet { color: #C41E24; }
+.offering-info ul { list-style: none; font-size: 0.75rem; line-height: 1.8; padding: 0; margin: 0; }
+.heart-badge { font-size: 0.75rem; font-weight: 600; }
+.btn-details {
+  display: inline-block;
+  background: #C41E24;
+  color: #fff;
+  padding: 8px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: center;
+  width: fit-content;
+  margin-top: auto;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.btn-details:hover { background: #8B1A1A; }
+@media (min-width: 768px) {
+  .offerings-section { padding: 48px 32px; }
+  .offering-card img { min-height: 280px; }
+}

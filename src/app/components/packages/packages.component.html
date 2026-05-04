@@ -1,0 +1,29 @@
+<section class="packages-section">
+  <h3>NinjaBox Packages</h3>
+  <div class="package-filters">
+    <button class="filter-btn" [ngClass]="{'active': activeFilter === 'all'}" (click)="setFilter('all')">All</button>
+    <button class="filter-btn" [ngClass]="{'active': activeFilter === 'veg'}" (click)="setFilter('veg')">Veg</button>
+    <button class="filter-btn" [ngClass]="{'active': activeFilter === 'nonveg'}" (click)="setFilter('nonveg')">Non-Veg</button>
+  </div>
+  <div class="price-tabs">
+    <button class="price-tab" [ngClass]="{'active': activePriceTab === 0}" (click)="setPriceTab(0)">🪙 Under ₹300</button>
+    <button class="price-tab" [ngClass]="{'active': activePriceTab === 1}" (click)="setPriceTab(1)">🪙 ₹300 - ₹450</button>
+    <button class="price-tab" [ngClass]="{'active': activePriceTab === 2}" (click)="setPriceTab(2)">🪙 ₹450+</button>
+  </div>
+  <div class="packages-grid">
+    <div class="package-card" *ngFor="let pkg of filteredPackages">
+      <div class="package-card-img">
+        <img [src]="pkg.image" [alt]="pkg.name" loading="lazy">
+        <span class="package-badge" [ngClass]="pkg.type === 'veg' ? 'veg' : 'nonveg'">
+          {{ pkg.type === 'veg' ? '● Veg' : '● Non-Veg' }}
+        </span>
+      </div>
+      <div class="package-card-body">
+        <h4>{{ pkg.name }}</h4>
+        <p class="package-price">Starting from <strong>₹{{ pkg.price }}</strong> per person</p>
+        <p class="package-availability">Next Available: <strong>Tomorrow 4:00 PM</strong></p>
+        <a href="#" class="btn-view-menu">View Menu</a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,20 @@
+.announcement-bar {
+  background: #FDE8E4;
+  overflow: hidden;
+  padding: 8px 0;
+  white-space: nowrap;
+}
+.announcement-scroll {
+  display: inline-flex;
+  animation: scroll-left 20s linear infinite;
+}
+.announcement-scroll span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #222;
+  padding: 0 48px;
+}
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}

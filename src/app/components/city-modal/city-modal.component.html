@@ -1,0 +1,11 @@
+<div class="city-modal-overlay" *ngIf="cityService.modalOpen$ | async" (click)="onOverlayClick()">
+  <div class="city-modal" (click)="$event.stopPropagation()">
+    <h2>Choose City</h2>
+    <div class="city-grid">
+      <button class="city-option" *ngFor="let city of cityService.cities" (click)="selectCity(city.name)">
+        <img [src]="city.image" [alt]="city.name" loading="lazy">
+        <span>{{ city.name }}</span>
+      </button>
+    </div>
+  </div>
+</div>

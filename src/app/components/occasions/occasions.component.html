@@ -1,0 +1,8 @@
+<section class="occasions-section">
+  <div class="scroll-row">
+    <div class="occasion-item" *ngFor="let o of occasions">
+      <img [src]="o.image" [alt]="o.name" loading="lazy">
+      <span>{{ o.name }}</span>
+    </div>
+  </div>
+</section>

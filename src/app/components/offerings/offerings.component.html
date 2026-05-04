@@ -1,0 +1,21 @@
+<section class="offerings-section">
+  <div class="section-header">
+    <h3>CATERING</h3>
+    <h4 class="red">OFFERINGS</h4>
+  </div>
+  <div class="offerings-grid">
+    <div class="offering-card" *ngFor="let o of offerings; let odd = odd" [class.reverse]="odd">
+      <img [src]="o.image" [alt]="o.name" loading="lazy">
+      <div class="offering-info">
+        <span class="offering-badge" *ngIf="o.badge">{{ o.badge }}</span>
+        <div class="logo-small">Cater<span>Ninja</span></div>
+        <h4 class="offering-name" [class.buffet]="o.nameClass === 'buffet'">{{ o.name }}</h4>
+        <ul>
+          <li *ngFor="let f of o.features">✅ {{ f }}</li>
+        </ul>
+        <span class="heart-badge" *ngIf="o.loved">❤️ Most Loved</span>
+        <a href="#" class="btn-details">Details</a>
+      </div>
+    </div>
+  </div>
+</section>

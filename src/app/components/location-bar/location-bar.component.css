@@ -1,0 +1,11 @@
+.location-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.location-info { display: flex; align-items: center; gap: 6px; }
+.location-info span { font-size: 1rem; font-weight: 600; }
+.edit-city-btn { padding: 4px; border: none; background: none; cursor: pointer; }

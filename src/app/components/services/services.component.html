@@ -1,0 +1,9 @@
+<section class="services-section">
+  <h6 class="section-subtitle">Choose Your Services</h6>
+  <div class="scroll-row">
+    <div class="service-item" *ngFor="let s of services">
+      <img [src]="s.image" [alt]="s.name" loading="lazy">
+      <span>{{ s.name }}</span>
+    </div>
+  </div>
+</section>

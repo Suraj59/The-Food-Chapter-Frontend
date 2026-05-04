@@ -1,0 +1,30 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.menu-btn {
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #222;
+  letter-spacing: -0.5px;
+}
+.logo span { color: #C41E24; }
+.whatsapp-btn {
+  display: flex;
+  align-items: center;
+}

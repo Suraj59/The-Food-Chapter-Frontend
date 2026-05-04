@@ -1,0 +1,26 @@
+.custom-cta {
+  margin: 24px 12px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(40,40,40,0.92), rgba(60,30,20,0.92)),
+              url('https://d3t167u6bqq6i3.cloudfront.net/frontend/NEWUI/new-banners/desktop/banner-2.webp') center/cover;
+  color: #fff;
+}
+.custom-cta-content { padding: 32px 24px; }
+.custom-cta h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 8px; }
+.custom-cta p { font-size: 0.9rem; opacity: 0.85; margin-bottom: 20px; line-height: 1.5; }
+.btn-create {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background: #fff;
+  color: #C41E24;
+  font-weight: 700;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.btn-create:hover { background: #f5f5f5; }
+.btn-create span { font-size: 1.2rem; }

@@ -1,0 +1,26 @@
+<section class="reviews-section">
+  <div class="section-header">
+    <h3>WHAT OUR CUSTOMER SAY</h3>
+    <h4 class="red">ABOUT US</h4>
+  </div>
+  <div class="reviews-intro">
+    <div class="quote-mark">&ldquo;</div>
+    <h2>Real Stories from <span class="red">Real Customers</span></h2>
+    <p>Get inspired by these stories.</p>
+  </div>
+  <div class="scroll-row">
+    <div class="review-card" *ngFor="let r of reviews">
+      <div class="review-header">
+        <div class="review-avatar">{{ r.initials }}</div>
+        <strong>{{ r.name }}</strong>
+      </div>
+      <p class="review-text">&ldquo;{{ r.text }}&rdquo;</p>
+      <div class="google-badge">
+        <span class="g-icon">G</span> Google Reviews ★★★★★
+      </div>
+    </div>
+  </div>
+  <div class="reviews-cta">
+    <a href="#" class="btn-reviews">See All Reviews</a>
+  </div>
+</section>
